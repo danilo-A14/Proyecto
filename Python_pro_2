@@ -1,0 +1,12 @@
+import random
+
+elements = "+-/*!&$#?=@abcdefghijklnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890"
+
+num =int(input("ingrese la longitud deseada de la contraseña"))
+
+password = ""
+
+for i in range(num):
+    password += random.choice(elements)
+
+print(password)
